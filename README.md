@@ -1,4 +1,4 @@
-# iKSS – kibernetinio saugumo incidentų ir įvykių registras
+# iKSS – Informacinė Kibernetinio Saugumo Sistema
 
 **Informacinė kibernetinio saugumo sistema** – tai sistema skirta fiksuoti įvykius, darbus, užduotis bei kibernetinio
 saugumo incidentus, sekti jų tyrimo eigą, o taip pat kaupti įrodymus ir istoriją. Sprendimas atitinka geriausias
