@@ -19,6 +19,19 @@ ir informacinių sistemų bei serverių registras. Kuria [CYBERS.LT](https://cyb
   ir artefaktai, atsarginės kopijos (vietoje arba S3), pasirašytos versijos ir programos failų vientisumo patikra.
 - Lietuvių ir anglų kalbos.
 
+## Kaip atrodo
+
+| | |
+|---|---|
+| ![Įvykių sąrašas](docs/img/ivykiai.png) | ![Incidentų sąrašas](docs/img/incidentai.png) |
+| Įvykių sąrašas | Incidentai su NKSC terminų žymomis |
+| ![Incidentas](docs/img/incidentas.png) | ![Sistema](docs/img/sistema.png) |
+| Incidento puslapis | Informacinė sistema: atsakingi asmenys, serveriai, įvykiai |
+| ![Kalendorius](docs/img/kalendorius.png) | ![Statistika](docs/img/ataskaitos.png) |
+| Kalendorius: užduotys ir NKSC terminai | Įvykių statistika |
+
+Nuotraukose – pavyzdiniai duomenys.
+
 ## Diegimas
 
 Sistema diegiama organizacijos serveryje (Linux, Docker) ir darbui interneto nereikalauja. Kiekviena versija – vienas
@@ -63,6 +76,9 @@ English.
 
 - [Installation and maintenance](docs/installation.md)
 - [User guide](docs/manual.md)
+
+Screenshots above (Lithuanian interface, sample data): events, incidents with NKSC deadline badges, incident page,
+information system page, calendar, statistics.
 
 The release file and the source code are available on request – write to info@cybers.lt. Releases are signed with the
 Ed25519 key shown above. Security issues – see [SECURITY.md](SECURITY.md). Licence: GNU AGPL v3 only, without any
