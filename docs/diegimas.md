@@ -128,6 +128,8 @@ parodo kopijų sąrašą, o
 
 atkuria. Prieš ką nors keisdama komanda visą kopiją patikrina: jei failas sugadintas arba užšifruotas kitu pagrindiniu raktu, niekas nepakeičiama. Komanda paprašo patvirtinimo – atsakykite `taip`. Atkūrimo metu sistema naršyklėje nepasiekiama (žiniatinklio serveris ir foninės užduotys sustabdomi, kol duomenys įkeliami) ir po jo pasileidžia pati. Po atkūrimo visiems vartotojams reikės prisijungti iš naujo.
 
+Jei atkūrimas nutrūko (pavyzdžiui, persikrovė serveris), sistema lieka nepasiekiama naršyklėje – paleiskite tą pačią komandą dar kartą.
+
 ### Atkūrimas naujame serveryje
 
 1. Įdiekite tą pačią arba naujesnę versiją (3 skyrius).

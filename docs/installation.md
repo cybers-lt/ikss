@@ -128,6 +128,8 @@ lists the backups, and
 
 restores one. Before changing anything the command checks the whole backup: if the file is damaged or encrypted with a different master key, nothing is changed. The command asks for confirmation; answer `yes`. During the restore the system cannot be reached in the browser (the web server and background tasks are stopped while the data is loaded) and it starts again by itself afterwards. After a restore all users have to sign in again.
 
+If the restore was interrupted (for example, the server restarted), the system stays unreachable in the browser – run the same command again.
+
 ### Restoring on a new server
 
 1. Install the same or a newer version (section 3).
