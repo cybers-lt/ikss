@@ -42,7 +42,7 @@ nepavykus grįžtama į ankstesnę versiją.
 - [Diegimo ir priežiūros instrukcija](docs/diegimas.md)
 - [Naudotojo vadovas](docs/vadovas.md)
 
-Versijos failą ir programos išeities kodą gauna paprašę – rašykite info@cybers.lt.
+Norėdami gauti prieigą prie bandomosios iKSS versijos arba jei norite atsisiųsti programą diegimui - rašykite el. paštu: info@cybers.lt.
 
 ## Versijų parašas
 
