@@ -1,7 +1,8 @@
 # iKSS
 
-**Informacinė kibernetinio saugumo sistema** – kibernetinių įvykių ir incidentų registras su pranešimų NKSC terminais
-ir informacinių sistemų bei serverių registras. Kuria [CYBERS.LT](https://cybers.lt).
+**Informacinė kibernetinio saugumo sistema** – tai sistema skirta fiksuoti įvykius, darbus, užduotis bei kibernetinio
+saugumo incidentus, sekti jų tyrimo eigą, o taip pat kaupti įrodymus ir istoriją. Sprendimas atitinka geriausias
+kibernetinio saugumo praktikas ir yra praktiškai naudojamas. Kuria [CYBERS.LT](https://cybers.lt).
 
 *English summary below.*
 
